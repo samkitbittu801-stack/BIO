@@ -122,7 +122,7 @@ SAMKIT SHAH NEW
 </head>
 <body>
     <div class="container">
-        <img class="profile-img" src="https://avatars.githubusercontent.com/u/16014524?v=4" alt="Samkit S Shah">
+        <img class="profile-img" src="https://drive.google.com/file/d/1SYkT-8dqzdDWtw5sMS3DSRolhRN_vjbn/view?usp=sharing" alt="Samkit S Shah">
         <h1>Samkit sanjay shah / call me bittu</h1>
         <div class="about">
             <p>
